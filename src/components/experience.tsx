@@ -21,8 +21,8 @@ export function Experience() {
             <div className="mx-auto grid justify-center gap-4 sm:grid-cols-2 md:max-w-[64rem] md:grid-cols-2">
                 <Card>
                     <CardHeader>
-                        <CardTitle>Senior React Developer</CardTitle>
-                        <CardDescription>Tech Corp Inc. | 2020 - Present</CardDescription>
+                        <CardTitle>Senior frontend Developer</CardTitle>
+                        <CardDescription>Tech9 Pvt Ltd. | 2021 - Present</CardDescription>
                     </CardHeader>
                     <CardContent className="grid gap-2">
                         <ul className="list-disc leading-normal ml-4 text-muted-foreground">
@@ -39,7 +39,7 @@ export function Experience() {
                 <Card>
                     <CardHeader>
                         <CardTitle>Frontend Developer</CardTitle>
-                        <CardDescription>Web Solutions Ltd. | 2016 - 2020</CardDescription>
+                        <CardDescription>Navyug Infosalutions Pvt Ltd. | 2018 - 2021</CardDescription>
                     </CardHeader>
                     <CardContent className="grid gap-2">
                         <ul className="list-disc leading-normal ml-4 text-muted-foreground">
