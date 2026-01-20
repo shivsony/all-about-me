@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Shiv - Expert React Developer",
-    description: "Personal portfolio of an 8-year experienced React JS developer.",
+    title: "Shivendra - Expert frontend Developer",
+    description: "Personal portfolio of an 8-year experienced frontend developer.",
 };
 
 export default function RootLayout({
