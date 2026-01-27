@@ -13,6 +13,9 @@ export function Hero() {
                     With 8 years of experience building accessible, high-performance web applications.
                     Specializing in React, Next.js, and modern UI/UX.
                 </p>
+                <p className="text-muted-foreground">
+                    From CI/CD to AWS, I have worked on a wide range of projects and technologies.
+                </p>
             </div>
             <div className="flex gap-4">
                 <Button asChild>
